@@ -8,5 +8,6 @@ Hello DevSprint attendees. Here's how you can help Varnam Project.
 * Test your language on Varnam, how is it ? Can you try making it better ?
 * See list of open issues, would you like to work on something in it ? https://github.com/orgs/varnamproject/projects/1
   * There are open issues related to language support, only people who know the language can work on it
+  * There are graphics related tasks as well, making images
 
 Join our Telegram or Matrix group for updates, discussions: https://varnamproject.github.io/about/
